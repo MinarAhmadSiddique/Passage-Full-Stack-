@@ -261,8 +261,10 @@ try {
             
  <form action="editUser.php" method="POST" style="margin-top: 10px;">
                     <button type="submit" class="btn btn-danger">Edit Account</button>
+
                 </form>
-                   
+                <br>
+                   <a href="user.php" class="btn" style="background-color:white;color:black;">Feeds</a>
             </div>
         </div>
     </div>

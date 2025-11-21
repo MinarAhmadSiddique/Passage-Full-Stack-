@@ -237,6 +237,7 @@ while($result=$query->fetch(PDO::FETCH_ASSOC)){
 </table>
 <br>
 <a href="logout.php" class="logout-button">Log Out</a>
+<a href="feeds.php" class="logout-button" style="background-color:white;color:black;">Check Feeds</a>
 </div>
 </body>
 </html>
